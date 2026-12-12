@@ -1,6 +1,4 @@
-### Daniel Gobbi
-
-Computer Science at UFES · Software Intern at EloGroup
+### Things I've built
 
 - **[Liberados](https://liberados.com.br)** ([repo](https://github.com/liberados-br/liberados)) — Searchable tracker for Registro.br's monthly `.br` domain release rounds.
 - **[Mão de Ofertas](https://maodeofertas.com.br)** ([repo](https://github.com/dmgobbi/mao-de-ofertas-showcase)) — Card-by-card Brazilian Black Friday deal browser with filters and shareable shortlists.
@@ -8,5 +6,3 @@ Computer Science at UFES · Software Intern at EloGroup
 - **[OndeFalou](https://ondefalou.com.br)** ([repo](https://github.com/dmgobbi/ondefalou)) — Searchable GigaCast podcast archive that jumps straight to the exact second a quote was spoken.
 - **[Alvorada](https://github.com/dmgobbi/alvorada)** ([APK](https://github.com/dmgobbi/alvorada/releases/download/v0.9.0-preview/alvorada-v0.9.0-preview.apk)) — React Native Bible reading-habit app with an offline Bible in PT, EN, and ES.
 - **[Meridian](https://meridianlab.com.br)** — Web studio for small-business sites and internal tools.
-
-[LinkedIn](https://linkedin.com/in/daniel-gobbi-022b88270)
